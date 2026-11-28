@@ -108,6 +108,18 @@
     "categoria": "Fotografia"
   },
   {
+    "titolo": "Itch.io",
+    "url": "https://itch.io/",
+    "descrizione": "Indie Games",
+    "categoria": "Videogames"
+  },
+  {
+    "titolo": "getfree.games",
+    "url": "https://getfree.games/",
+    "descrizione": "Giochi gratuiti o quasi disponibili sulle piattaforme.",
+    "categoria": "Videogames"
+  },
+  {
     "titolo": "Supermoderno TV",
     "url": "https://www.youtube.com/@supermodernotv",
     "descrizione": "Canale di Supermoderno, nuovo progetto di Massimo Banzi (Quello di arduino)",
