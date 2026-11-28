@@ -89,6 +89,7 @@ body {
 /* Tipografia condivisa tra pagine e articoli. */
 .content,
 .post-title,
+.post-time,
 .post-content {
   font-family: Verdana, Geneva, Arial, Helvetica, sans-serif;
   overflow-wrap: break-word;
@@ -102,6 +103,10 @@ body {
 
 .content {
   font-size: 14px;
+}
+
+.post-time {
+  font-size: 12px;
 }
 
 .post-title {

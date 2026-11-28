@@ -7,7 +7,7 @@ title: About
 		<div class="content">
 			<h2>Ciao...</h2>
 			<p>
-				<b>Sono</b> questo nella foto a sinistra (quello grande), mi chiamo Roberto M...censura... 
+				<b>Sono</b> questo nella foto a sinistra (quello grande), mi chiamo Roberto M. (🚫privacy please) 
 			</p>
 			<div id="counter">Ho <b>46 anni</b>.</div>
 			<p>
