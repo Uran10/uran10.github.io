@@ -102,6 +102,12 @@
     "categoria": "Fotografia"
   },
   {
+    "titolo": "DPReview",
+    "url": "https://www.dpreview.com/",
+    "descrizione": "Review su fotocamere",
+    "categoria": "Fotografia"
+  },
+  {
     "titolo": "Supermoderno TV",
     "url": "https://www.youtube.com/@supermodernotv",
     "descrizione": "Canale di Supermoderno, nuovo progetto di Massimo Banzi (Quello di arduino)",
