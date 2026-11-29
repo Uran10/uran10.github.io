@@ -54,6 +54,11 @@ collections:
           strip_metadata: true
       - { label: Didascalia, name: caption, widget: text }
       - { label: Luogo dello scatto, name: location, widget: string, required: false }
+      - label: Coordinate dello scatto
+        name: photo_coordinates
+        widget: photo-location
+        required: false
+        hint: Usa la posizione attuale se sei nel luogo dello scatto. Le coordinate saranno pubbliche.
       - label: Contenuto
         name: body
         widget: hidden
