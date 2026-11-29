@@ -1,0 +1,8 @@
+{% assign photo_location = include.location | strip %}
+<figure class="post-photo">
+  <img src="{{ include.photo | relative_url | escape }}" alt="{{ page.title | escape }}">
+  <figcaption>
+    {{ include.caption | escape | newline_to_br }}
+    {% if photo_location != empty %}<br><small>{{ photo_location | escape }}</small>{% endif %}
+  </figcaption>
+</figure>

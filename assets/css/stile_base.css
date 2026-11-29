@@ -125,6 +125,14 @@ body {
   height: auto;
 }
 
+.post-photo {
+  margin: 0;
+}
+
+.post-photo img {
+  max-width: min(100%, 700px);
+}
+
 .post-content pre {
   max-width: 100%;
   overflow-x: auto;

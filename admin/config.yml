@@ -25,3 +25,36 @@ collections:
       - { label: "Tags", name: "tags", widget: "string", required: false }
       - { label: "Descrizione/Incipit", name: "description", widget: "string", required: false }
       - { label: "Testo del Post", name: "body", widget: "markdown" }
+
+  - name: foto
+    label: Foto
+    label_singular: Foto
+    folder: _posts/foto
+    create: true
+    extension: md
+    format: frontmatter
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    media_folder: "/assets/images/posts/foto/{{filename}}"
+    public_folder: "/assets/images/posts/foto/{{filename}}"
+    editor:
+      preview: false
+    fields:
+      - { label: Layout, name: layout, widget: hidden, default: post }
+      - { label: Categoria, name: categories, widget: hidden, default: foto }
+      - { label: Titolo, name: title, widget: string }
+      - label: Foto
+        name: photo
+        widget: image
+        choose_url: false
+        hint: Carica una foto JPEG, PNG o WebP. Decap la prepara a 700 px di larghezza.
+        pattern: ['\.(?:[jJ][pP][eE]?[gG]|[pP][nN][gG]|[wW][eE][bB][pP])$', 'Carica una foto JPEG, PNG o WebP.']
+        media_processing:
+          enabled: true
+          width: 700
+          strip_metadata: true
+      - { label: Didascalia, name: caption, widget: text }
+      - { label: Luogo dello scatto, name: location, widget: string, required: false }
+      - label: Contenuto
+        name: body
+        widget: hidden
+        default: '{% include post_photo.html photo=page.photo caption=page.caption location=page.location %}'
