@@ -12,6 +12,12 @@
     "categoria": "Informatica"
   },
   {
+    "titolo": "The Silicon Underground",
+    "url": "https://dfarq.homeip.net/",
+    "descrizione": "Un blog di un appassionato di informatica.",
+    "categoria": "Informatica"
+  },
+  {
     "titolo": "Rekall",
     "url": "https://rekall.me/",
     "descrizione": "Immagini cyberpunk",
@@ -51,6 +57,12 @@
     "titolo": "Hackaday",
     "url": "https://hackaday.com/",
     "descrizione": "Hack inteso come modifica",
+    "categoria": "Vari"
+  },
+  {
+    "titolo": "Adafruit",
+    "url": "https://www.adafruit.com/",
+    "descrizione": "Sito di elettronica",
     "categoria": "Vari"
   },
   {
