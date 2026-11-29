@@ -8,10 +8,18 @@ sitemap: false
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
-    <meta http-equiv="refresh" content="0; url={{ '/admin/photo/' | relative_url }}">
+    <link href="{{ '/admin/config.yml' | relative_url }}" type="text/yaml" rel="cms-config-url">
     <title>Pubblica una foto</title>
   </head>
   <body>
-    <a href="{{ '/admin/photo/' | relative_url }}">Pubblica una foto</a>
+    <script>
+      if (!window.location.hash) {
+        window.history.replaceState(null, '', '#/collections/foto/new');
+      }
+      window.CMS_MANUAL_INIT = true;
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+    <script src="{{ '/admin/photo-location.js' | relative_url }}"></script>
+    <script>CMS.init();</script>
   </body>
 </html>

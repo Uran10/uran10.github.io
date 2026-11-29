@@ -12,6 +12,15 @@ layout: none
     <!-- Include lo script principale di Decap CMS -->
     <script src="https://cdn.jsdelivr.net/npm/decap-cms@^3.0.0/dist/decap-cms.js"></script>
     <script>
+      function openPhotoEditor() {
+        if (/^#\/collections\/foto(?:\/|$)/.test(window.location.hash)) {
+          window.location.replace("{{ '/admin/foto.html' | relative_url }}" + window.location.hash);
+        }
+      }
+
+      window.addEventListener('hashchange', openPhotoEditor);
+      openPhotoEditor();
+
       const emojiGroups = {
         Faccine: ['😀', '😂', '😊', '😍', '🤔', '😢'],
         Gesti: ['👍', '👏', '🙌', '🙏', '👋'],
