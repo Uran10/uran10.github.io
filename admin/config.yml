@@ -34,8 +34,8 @@ collections:
     extension: md
     format: frontmatter
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    media_folder: "/assets/images/posts/foto/{{filename}}"
-    public_folder: "/assets/images/posts/foto/{{filename}}"
+    media_folder: "/assets/images/posts/foto"
+    public_folder: "/assets/images/posts/foto"
     editor:
       preview: false
     fields:
