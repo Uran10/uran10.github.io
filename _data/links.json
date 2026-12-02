@@ -120,6 +120,12 @@
     "categoria": "Fotografia"
   },
   {
+    "titolo": "lomography",
+    "url": "https://www.lomography.it/",
+    "descrizione": "Il sito delle lomo",
+    "categoria": "Fotografia"
+  },
+  {
     "titolo": "Itch.io",
     "url": "https://itch.io/",
     "descrizione": "Indie Games",
