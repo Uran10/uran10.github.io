@@ -106,6 +106,8 @@ body {
 }
 
 .post-time {
+  display: block;
+  margin-bottom: 6px;
   font-size: 12px;
 }
 
@@ -139,7 +141,20 @@ body {
 }
 
 .post-navigation {
-  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.post-navigation a {
+  min-width: 0;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.post-navigation .next-post {
+  margin-left: auto;
+  text-align: right;
 }
 
 .post-comment-count {
