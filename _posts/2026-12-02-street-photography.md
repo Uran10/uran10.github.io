@@ -5,7 +5,7 @@ date: 2026-12-02T22:43:00.000+01:00
 categories: blog
 tags: fotografia
 ---
-<a href="https://erickimphotography.com/blog/2012/03/16/75-inspirational-street-photography-books-you-gotta-own/"><h2>75+ Inspirational Street Photography Books You Gotta Own</h2></a>
+<h2><a href="https://erickimphotography.com/blog/2012/03/16/75-inspirational-street-photography-books-you-gotta-own/">75+ Inspirational Street Photography Books You Gotta Own</a></h2>
 Visto il natale sarebbe una buna lista di idee regalo per un appassionato.\
 Nella lista probabilmente conosco solo Cartier-Bresson, Vivian Meyer, Robert Frank, e pochi altri (vabbe, e la Magnum).
 
