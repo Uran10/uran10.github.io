@@ -84,6 +84,18 @@
     "categoria": "Vari"
   },
   {
+    "titolo": "Gates notes",
+    "url": "https://www.gatesnotes.com/",
+    "descrizione": "Il blog di Bill Gates.",
+    "categoria": "Vari"
+  },
+  {
+    "titolo": "Woz.org",
+    "url": "https://woz.org/",
+    "descrizione": "Il sito di Steve Wozniak, il cofondatore di Apple.",
+    "categoria": "Vari"
+  },
+  {
     "titolo": "Github",
     "url": "https://github.com/",
     "descrizione": "Casa dolce casa",
