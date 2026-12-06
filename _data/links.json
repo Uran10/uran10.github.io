@@ -17,6 +17,18 @@
     "descrizione": "Un blog di un appassionato di informatica.",
     "categoria": "Informatica"
   },
+ {
+    "titolo": "offshore.cat",
+    "url": "https://offshore.cat/",
+    "descrizione": "Una lista di servizi (hosting, VPN, mail) catalogati per posizione e privacy.",
+    "categoria": "Informatica"
+  },
+   {
+    "titolo": "KYCnotMe",
+    "url": "https://kycnot.me/",
+    "descrizione": "KYC (Know Your Customer) è una directory di alternative affidabili per acquistare, scambiare, negoziare e utilizzare criptovalute senza dover rivelare la propria identità, preservando così il diritto alla privacy.",
+    "categoria": "Informatica"
+  },
   {
     "titolo": "Rekall",
     "url": "https://rekall.me/",
