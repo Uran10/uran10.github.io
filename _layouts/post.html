@@ -1,7 +1,7 @@
 ---
 layout: blog
 ---	  
-<span class="post-time">{% include date_it.html date=page.date %}</span>
+<span class="post-time">{% include date_it.html date=page.date %} {% if page.categories contains 'blog' %}{{page.date | date: "%H:%M" }}{% endif %}</span>
 <div class="post-title">
 <a href="{{ post.url }}">{{ page.title }}</a>
 </div>
