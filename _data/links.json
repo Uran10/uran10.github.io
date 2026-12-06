@@ -50,13 +50,13 @@
   {
     "titolo": "Instructables",
     "url": "https://www.instructables.com/",
-    "descrizione": "Sito per makers",
+    "descrizione": "Instructables è una community per makers",
     "categoria": "Vari"
   },
   {
     "titolo": "fantascienza.com",
     "url": "https://www.fantascienza.com/",
-    "descrizione": "Sito sulla fantascienza",
+    "descrizione": "Il sito sulla fantascienza",
     "categoria": "Vari"
   },
   {
@@ -92,7 +92,7 @@
   {
     "titolo": "Coding horror",
     "url": "https://blog.codinghorror.com/",
-    "descrizione": "Un blog di un appassionato di informatica.",
+    "descrizione": "Un blog di un appassionato di informatica (il fondatore di  StackOverflow).",
     "categoria": "Vari"
   },
   {
@@ -105,6 +105,12 @@
     "titolo": "Woz.org",
     "url": "https://woz.org/",
     "descrizione": "Il sito di Steve Wozniak, il cofondatore di Apple.",
+    "categoria": "Vari"
+  },
+  {
+    "titolo": "Richard Stallman's Personal Site",
+    "url": "https://stallman.org/",
+    "descrizione": "Il sito di Richard Stallman.",
     "categoria": "Vari"
   },
   {
