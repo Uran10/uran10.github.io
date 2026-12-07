@@ -114,6 +114,12 @@
     "categoria": "Vari"
   },
   {
+    "titolo": "CryptoMe",
+    "url": "https://cryptome.org/",
+    "descrizione": "Cryptome accetta documenti per la pubblicazione vietati dai governi di tutto il mondo, in particolare materiale sulla libertà di espressione, la privacy, la crittografia, le tecnologie a duplice uso, la sicurezza nazionale, l'intelligence e la governance segreta - documenti aperti, segreti e classificati - ma non limitati a questi",
+    "categoria": "Vari"
+  },
+  {
     "titolo": "Github",
     "url": "https://github.com/",
     "descrizione": "Casa dolce casa",
