@@ -8,7 +8,30 @@ show_webrings: true
   <div class="content"><i>Kirby ha deciso di sedersi sul blog, ora il blog appartiene a Kirby, questa è la legge.</i><br><br>
   L'<a href="/archivio.html">archivio dei post</a> dove vederli tutti.<br>
   Nell <a href="/archivio2.html">archivio2</a> invece li puoi vavigare per mese, devo ancora decidermi a quale usare.</div>
-  <img src="/assets/images/Kirby_sagoma.png" alt="Kirby" style="display: block;">
+  <img id="immagine_kirby" src="/assets/images/Kirby_sagoma.png" alt="Kirby" style="display: block;">
+  <script>
+  const img = document.getElementById("immagine_kirby");
+
+  function vibraImmagine() {
+    img.animate(
+      [
+        { transform: "translate(0, 0) rotate(0deg)" },
+        { transform: "translate(-4px, 2px) rotate(-1.5deg)" },
+        { transform: "translate(4px, -2px) rotate(1.5deg)" },
+        { transform: "translate(-3px, -1px) rotate(-1deg)" },
+        { transform: "translate(3px, 1px) rotate(1deg)" },
+        { transform: "translate(0, 0) rotate(0deg)" }
+      ],
+      {
+        duration: 250, // durata in millisecondi
+        iterations: 2  // quante volte ripetere la vibrazione
+      }
+    );
+  }
+
+  // Esempio: vibra al clic
+  img.addEventListener("click", vibraImmagine);
+</script>
 </div>
 {% for post in site.posts limit:15 %}
 <hr />
