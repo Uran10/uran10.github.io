@@ -122,7 +122,7 @@
   {
     "titolo": "gosha.net",
     "url": "https://gosha.net/",
-    "descrizione": "Un Blog personale",
+    "descrizione": "",
     "categoria": "Blogroll"
   },
   {
@@ -141,6 +141,12 @@
     "titolo": "chezDreadnaut",
     "url": "https://dreadnaut.altervista.org/",
     "descrizione": "chezDreadnaut raccoglie scritti, fotografie ed altre stranezze prodotte da Dreadnaut, un curioso essere umano.",
+    "categoria": "Blogroll"
+  },
+  {
+    "titolo": "Paul Stamatiou",
+    "url": "https://paulstamatiou.com/",
+    "descrizione": "",
     "categoria": "Blogroll"
   },
   {
