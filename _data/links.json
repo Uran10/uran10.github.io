@@ -86,19 +86,19 @@
   {
     "titolo": "Schneier on Security",
     "url": "https://www.schneier.com/",
-    "descrizione": "Il blog di Bruce Schneier, un famoso crittografo.",
+    "descrizione": "Il sito di Bruce Schneier, un famoso crittografo.",
     "categoria": "Vari"
   },
   {
     "titolo": "Coding horror",
     "url": "https://blog.codinghorror.com/",
-    "descrizione": "Un blog di un appassionato di informatica (il fondatore di  StackOverflow).",
+    "descrizione": "Un sito di un appassionato di informatica (nonche il fondatore di StackOverflow).",
     "categoria": "Vari"
   },
   {
     "titolo": "Gates notes",
     "url": "https://www.gatesnotes.com/",
-    "descrizione": "Il blog di Bill Gates.",
+    "descrizione": "Il sito di Bill Gates.",
     "categoria": "Vari"
   },
   {
@@ -123,13 +123,25 @@
     "titolo": "gosha.net",
     "url": "https://gosha.net/",
     "descrizione": "Un Blog personale",
-    "categoria": "Vari"
+    "categoria": "Blogroll"
   },
   {
     "titolo": "mmm.s-ol.nu",
     "url": "https://mmm.s-ol.nu/",
     "descrizione": "I’m s-ol bekic, a designer and creative technologist currently based in milano",
-    "categoria": "Vari"
+    "categoria": "Blogroll"
+  },
+  {
+    "titolo": "Julia Evans",
+    "url": "https://jvns.ca/",
+    "descrizione": "Un blog sulla tecnologia.",
+    "categoria": "Blogroll"
+  },
+  {
+    "titolo": "chezDreadnaut",
+    "url": "https://dreadnaut.altervista.org/",
+    "descrizione": "chezDreadnaut raccoglie scritti, fotografie ed altre stranezze prodotte da Dreadnaut, un curioso essere umano.",
+    "categoria": "Blogroll"
   },
   {
     "titolo": "Github",
