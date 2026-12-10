@@ -123,7 +123,13 @@
     "titolo": "gosha.net",
     "url": "https://gosha.net/",
     "descrizione": "Un Blog personale",
-    "categoria": "Fotografia"
+    "categoria": "Vari"
+  },
+  {
+    "titolo": "mmm.s-ol.nu",
+    "url": "https://mmm.s-ol.nu/",
+    "descrizione": "I’m s-ol bekic, a designer and creative technologist currently based in milano",
+    "categoria": "Vari"
   },
   {
     "titolo": "Github",
