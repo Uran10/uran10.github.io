@@ -26,4 +26,6 @@ I principali modelli open sono cinesi:
 E secondo me sono una chiara strategia cinese per combattere l'egemonia AI Americana. Non possono contrastare le aziende statunitensi con i numeri e quindi puntano a distribuire modelli open.  
 *Se ci pensate, tra 5/10 anni i processori (e soprattutto la ram) per far girare un AI in locale saranno economicamente alla portata di tutti e probabilmente più economiche sul lungo periodo di abbonamenti con AI tracciate e controllate.* Se ci aggiungete che le attuali aziende di intelligenza artificiale non hanno ancora fatto uno straccio di utile devono correre ai ripari per non perdere clienti.
 
-
+Aggiungo un link trovato nella stessa pagina:  
+[2023: Google: «Non abbiamo alcun vantaggio competitivo. E nemmeno OpenAI»](https://newsletter.semianalysis.com/p/google-we-have-no-moat-and-neither)  
+Nel 2023 Google si faceva più o meno la stessa domanda in sostanza, i sistemi chiusi sono molto costosi e hanno dei limiti di utilizzo e questo alla fine porrebbe essere un boomerang quando i modelli open diventeranno veramente utilizzabili da tutti.  
