@@ -138,6 +138,12 @@
     "categoria": "Vari"
   },
   {
+    "titolo": "Hackertube",
+    "url": "https://hackertube.org/",
+    "descrizione": "I video YouTube che gli utenti di Hacker News consigliano di guardare.",
+    "categoria": "Vari"
+  },
+  {
     "titolo": "gosha.net",
     "url": "https://gosha.net/",
     "descrizione": "",
@@ -177,6 +183,18 @@
     "titolo": "Burgeon Lab",
     "url": "https://burgeonlab.com/",
     "descrizione": "Tech Enthusiast's Logbook",
+    "categoria": "Blogroll"
+  },
+  {
+    "titolo": "nicchan.me",
+    "url": "https://www.nicchan.me/",
+    "descrizione": "Hi, I'm Nic Chan and I am an independent front-end web developer.",
+    "categoria": "Blogroll"
+  },
+  {
+    "titolo": "ky.fyi",
+    "url": "https://ky.fyi/",
+    "descrizione": "Ky Decker desings interfaces in NYC",
     "categoria": "Blogroll"
   },
   {
