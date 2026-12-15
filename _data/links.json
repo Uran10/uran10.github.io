@@ -252,6 +252,18 @@
     "categoria": "Videogames"
   },
   {
+    "titolo": "AnimeClick",
+    "url": "https://www.animeclick.it/",
+    "descrizione": "Recensioni e notizie su manga, anime, fansub, videogiochi e Giappone.",
+    "categoria": "Fumetti/Manga"
+  },
+  {
+    "titolo": "MegaTokyo",
+    "url": "https://www.megatokyo.it/",
+    "descrizione": "Fumetto megatokyo [versione tradotta].",
+    "categoria": "Fumetti/Manga"
+  },
+  {
     "titolo": "Supermoderno TV",
     "url": "https://www.youtube.com/@supermodernotv",
     "descrizione": "Canale di Supermoderno, nuovo progetto di Massimo Banzi (Quello di arduino)",
