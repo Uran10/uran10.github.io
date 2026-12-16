@@ -264,6 +264,12 @@
     "categoria": "Fumetti/Manga"
   },
   {
+    "titolo": "xkcd",
+    "url": "https://xkcd.com/",
+    "descrizione": "A webcomic of romance, sarcasm, math, and language.",
+    "categoria": "Fumetti/Manga"
+  },
+  {
     "titolo": "Supermoderno TV",
     "url": "https://www.youtube.com/@supermodernotv",
     "descrizione": "Canale di Supermoderno, nuovo progetto di Massimo Banzi (Quello di arduino)",
