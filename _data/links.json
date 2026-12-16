@@ -144,6 +144,18 @@
     "categoria": "Vari"
   },
   {
+    "titolo": "Diggita",
+    "url": "https://diggita.com/",
+    "descrizione": "Notizie, idee e discussioni costruite dalle community.",
+    "categoria": "Vari"
+  },
+  {
+    "titolo": "Feddit",
+    "url": "https://feddit.it/",
+    "descrizione": "Feddit è l’alternativa italiana a Reddit, basata sul software Lemmy.",
+    "categoria": "Vari"
+  },
+  {
     "titolo": "gosha.net",
     "url": "https://gosha.net/",
     "descrizione": "",
