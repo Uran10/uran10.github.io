@@ -19,19 +19,19 @@ In questi casi c'è la buona vecchia pirateria.
 La mia principale fonte è telegram, sia per la quantità di roba, sia per la velocità di scarico, basta cliccarci sopra e scarica.  
 *ho difficoltà a darvi i link, perchè questi vengono chiusi facilmente*  
 Cercate  
-•└'•⊢•┌┌┐┌•□┘•└□ ┐•┌‹•┐•┐•⊢ ⊣┌ ┐┌┐┌ ┌•└ ⊥┘•┌•⊣┘•□ - ∧⊤□ •┌□∧‹•┌•□  
-•└┘ ⊢‹•⊣□∧∧□•┌┌┘ ⊣┌ ›┌•□•›!  
-└•⊢•⊣┌└ ∨└┘•□ ┌∧┘•└•‹  
-⊢‹•⊣□∧∧┌ & ┐□□•⊥ - •⊢⊢⊢  
-∨⊤┌•□⊣□•□ ∧□┘•⊣ | •⊣┘•□┐┘ ∨└┘•□ ⊣•⊢•∨•□•└•⊢┘⊣ [┌∧┘]  
-*(nelle app di questo sito trovate "codici" che vi permette di decodificare Pigpen)*
+O'ruljlqdoh juxssr gl Jljl lo edupdq - wkh uhwxuq  
+Od ixphwwhuld gl Zlqc!  
+Frplf Vfdq Lwdob    
+Ixphwwl & juhhn - RII  
+Vklqghq Whdp | Pdqjd Vfdq Grzqordg [LWD]   
+*(nelle app di questo sito trovate "codici" che vi permette di decodificare con cifrario di cesare [3])*
 
 Ci sono anche siti (che non so come siano ancora aperti) traducono direttamente i manga e pubblicano la loro versione, ad es:  
 ⊤∧∧•┐∨://•∨•∨•∨.•┐⊤•⊢□•□┌•∧∨└┘•□∨.└•⊢•⊣/  
 ⊤∧∧•┐∨://•⊢•□□•┐┌□└□•┐•⊢•∨□•┌.•□□∧/  
 ⊤∧∧•┐∨://•┘‹┌•□•┘‹∧∨‹∧□┘•⊣.⊢•⊢•┌‹•⊣└•⊢•⊣•⊣‹•□┌∧•‹.•□□∧/
 (ci sono molti forumcommunity simili)  
-*(nelle app di questo sito trovate "codici" che vi permette di decodificare Pigpen)*
+*(nelle app di questo sito trovate "codici" che vi permette di decodificare con cifrario di cesare [3])*
 ### Workflow  
 I manga sono solitamente disponibili in formato pdf o cbz (che non sono altro che zip con dentro le immagini delle pagine).
 I file vanno adattati per la visualizzazione, e per fare questo ci viene in aiuto   
