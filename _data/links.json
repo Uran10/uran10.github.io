@@ -216,9 +216,15 @@
     "categoria": "Blogroll"
   },
   {
-    "titolo": "tommi.space",
+    "titolo": "Tommi.space",
     "url": "https://tommi.space/",
     "descrizione": "La rappresentazione virtuale del caos nella mente di Tommi",
+    "categoria": "Blogroll"
+  },
+  {
+    "titolo": "Flamed Fury",
+    "url": "https://flamedfury.com/",
+    "descrizione": "An everything/nothing personal site",
     "categoria": "Blogroll"
   },
   {
