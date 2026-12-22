@@ -27,9 +27,9 @@ Vklqghq Whdp | Pdqjd Vfdq Grzqordg [LWD]
 *(nelle app di questo sito trovate "codici" che vi permette di decodificare con cifrario di cesare [3])*
 
 Ci sono anche siti (che non so come siano ancora aperti) traducono direttamente i manga e pubblicano la loro versione, ad es:  
-⊤∧∧•┐∨://•∨•∨•∨.•┐⊤•⊢□•□┌•∧∨└┘•□∨.└•⊢•⊣/  
-⊤∧∧•┐∨://•⊢•□□•┐┌□└□•┐•⊢•∨□•┌.•□□∧/  
-⊤∧∧•┐∨://•┘‹┌•□•┘‹∧∨‹∧□┘•⊣.⊢•⊢•┌‹•⊣└•⊢•⊣•⊣‹•□┌∧•‹.•□□∧/
+KWWSV://ZZZ.SKRHQLAVFDQV.FRP/  
+KWWSV://RQHSLHFHSRZHU.QHW/  
+KWWSV://MXLQMXWVXWHDP.IRUXPFRPPXQLWB.QHW/  
 (ci sono molti forumcommunity simili)  
 *(nelle app di questo sito trovate "codici" che vi permette di decodificare con cifrario di cesare [3])*
 ### Workflow  
