@@ -1,6 +1,13 @@
-Il 24 Settembre 2007 l'Università di Pavia ha conferito una laurea ad honorem in Ingegneria Informatica a Richard Stallman.  
-Di seguito ecco la «lectio doctoralis» tradotta in italiano.  
-[fonte: http://linuxdidattica.org/rms/lectio-stallman-it.html]
+---
+layout: notes
+title:  "Lectio doctoralis di Richard Stallman"
+---
+
+*Il 24 Settembre 2007 l'Università di Pavia ha conferito una laurea ad honorem in Ingegneria Informatica a Richard Stallman.  
+Di seguito ecco la «lectio doctoralis» tradotta in italiano.*  
+[fonte: <http://linuxdidattica.org/rms/lectio-stallman-it.html>]
+
+#### «Lectio doctoralis» di Richard Stallman
 
 L'innovazone può creare ricchezza e, talvolta, questa ricchezza può portare una prosperità economica diffusa, specialmente in assenza di un'economia neo-liberista che impedisca tale risultato.
 
@@ -30,7 +37,7 @@ Tutte le forme di libertà a cui teniamo vengono trasformate quando le attività
 
 Non tutti desiderano essere programmatori, non tutti possono imparare personalmente come studiare e come modificare il codice sorgente. Però, in un mondo dove il software sia libero chiunque può, se lo ritiene necessario, pagare qualcun altro per effettuare le modifiche; può convincere un parente programmatore a modificare il software per conto suo, se lo ritiene veramente importante. Potrebbe anche fare una colletta con altri utenti per assumere un programmatore. E il semplice fatto che ci siano milioni di programmatori in grado di studiare e modificare i programmi significa che ove vi siano comportamenti malevoli quasi sicuramente qualcun altro, con le capacità necessarie, troverebbe e correggerebbe il malfunzionamento, e voi trovereste la versione corretta senza fare sforzi eccessivi. Perciò avremmo tutti beneficio, sia i programmatori che i non programmatori, dalle libertà che ci vengono garantite dal software. La libertà di cooperare e la libertà di controllare personalmente la nostra vita. Queste libertà vanno di pari passo perché entrambe rappresentano l'opposto della sottomissione al potere di uno sviluppatore dittatoriale, che può prendere unilateralmente decisioni che nessun altro ha la possibilità di modificare.
 
-Il Software Libero ha una relazione speciale con le Università, anzi con le scuole di ogni ordine e grado; questo perché il Software Libero favorisce l'istruzione, mentre il software proprietario la vieta. Non c'è compatibilità tra l'istruzione e il software proprietario: non da un punto di vista etico.
+**Il Software Libero ha una relazione speciale con le Università, anzi con le scuole di ogni ordine e grado; questo perché il Software Libero favorisce l'istruzione, mentre il software proprietario la vieta. Non c'è compatibilità tra l'istruzione e il software proprietario: non da un punto di vista etico.**
 
 Il codice sorgente e i metodi realizzativi del Software Libero sono parte del sapere umano; la missione di ogni scuola è la diffusione del sapere. Il software proprietario non è parte del sapere umano, è un sapere segreto e confinato, che le scuole non sono autorizzate a diffondere. Le scuole che si accorgono di ciò escludono dai propri edifici il software proprietario; e così dovrebbe fare ogni scuola. Non solo per risparmiare denaro (un ovvio vantaggio che stuzzicherà immediatamente molti dirigenti scolastici), ma anche per ragioni etiche. Per esempio, perché molti sviluppatori di software proprietario offrono sconti e copie gratuite del proprio software non libero a scuole e studenti?
 
